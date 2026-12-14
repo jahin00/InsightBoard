@@ -1,0 +1,21 @@
+date,region,category,product,revenue,units,customer_rating
+2026-01-03,Dhaka,Electronics,Headphones,1240,31,4.6
+2026-01-08,Dhaka,Clothing,Jacket,860,18,4.2
+2026-01-14,Cumilla,Electronics,Smartphone,2890,12,4.8
+2026-01-21,Chattogram,Groceries,Rice 5kg,640,80,4.4
+2026-02-02,Dhaka,Electronics,Laptop,3420,6,4.9
+2026-02-11,Sylhet,Clothing,T-Shirt,420,35,4.1
+2026-02-18,Dhaka,Groceries,Oil 2L,510,64,4.3
+2026-03-01,Cumilla,Electronics,Headphones,1480,37,4.7
+2026-03-09,Dhaka,Clothing,Jacket,990,21,4.5
+2026-03-16,Chattogram,Electronics,Smartphone,3150,13,4.6
+2026-04-04,Dhaka,Groceries,Rice 5kg,720,90,4.4
+2026-04-12,Sylhet,Electronics,Laptop,3680,7,4.8
+2026-05-06,Dhaka,Electronics,Headphones,1620,40,4.7
+2026-05-15,Cumilla,Clothing,T-Shirt,480,40,4.0
+2026-06-02,Dhaka,Electronics,Smartphone,3340,14,4.9
+2026-06-20,Chattogram,Groceries,Oil 2L,580,72,4.3
+2026-07-08,Dhaka,Clothing,Jacket,1120,24,4.6
+2026-08-03,Dhaka,Electronics,Laptop,3910,8,4.9
+2026-09-10,Cumilla,Groceries,Rice 5kg,690,86,4.5
+2026-10-05,Dhaka,Electronics,Headphones,1810,45,4.8
